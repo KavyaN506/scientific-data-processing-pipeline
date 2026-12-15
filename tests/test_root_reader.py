@@ -32,7 +32,7 @@ def test_read_root_dataset_success(sample_root_file):
     assert metadata["tree_name"] == "Events"
     assert metadata["entry_count"] == 3
     assert "event_id" in metadata["available_branches"]
-    assert metadata["checksum_sha256"]
+    assert len(metadata["checksum_sha256"]) == 64
 
 
 def test_read_selected_branches(sample_root_file):

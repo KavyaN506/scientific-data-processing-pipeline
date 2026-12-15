@@ -1,18 +1,8 @@
 from pathlib import Path
-import hashlib
 
 import pandas as pd
 
-
-def calculate_file_checksum(file_path: Path) -> str:
-    """Calculate the SHA-256 checksum of a file."""
-    sha256 = hashlib.sha256()
-
-    with file_path.open("rb") as file:
-        for chunk in iter(lambda: file.read(8192), b""):
-            sha256.update(chunk)
-
-    return sha256.hexdigest()
+from scipipe.ingestion.file_utils import calculate_file_checksum
 
 
 def read_csv_dataset(
@@ -67,6 +57,8 @@ def read_csv_dataset(
                 f"Missing required columns: {missing_columns}"
             )
 
+    checksum_sha256 = calculate_file_checksum(path)
+
     metadata = {
         "source": str(path.resolve()),
         "format": "csv",
@@ -74,7 +66,8 @@ def read_csv_dataset(
         "row_count": len(dataframe),
         "column_count": len(dataframe.columns),
         "columns": dataframe.columns.tolist(),
-        "sha256": calculate_file_checksum(path),
+        "checksum_sha256": checksum_sha256,
+        "sha256": checksum_sha256,
     }
 
     return dataframe, metadata

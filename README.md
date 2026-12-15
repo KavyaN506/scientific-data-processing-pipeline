@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/KavyaN506/SciPipe/actions/workflows/tests.yml">
-    <img src="https://github.com/KavyaN506/SciPipe/actions/workflows/tests.yml/badge.svg" alt="CI Status" />
+  <a href="https://github.com/KavyaN506/scientific-data-processing-pipeline/actions/workflows/tests.yml">
+    <img src="https://github.com/KavyaN506/scientific-data-processing-pipeline/actions/workflows/tests.yml/badge.svg" alt="CI Status" />
   </a>
   <img src="https://img.shields.io/badge/Python-3.11%2B-blue?logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/ROOT-Data%20Support-6C3483" alt="ROOT Support" />
@@ -197,8 +197,8 @@ SciPipe/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/KavyaN506/SciPipe.git
-cd SciPipe
+git clone https://github.com/KavyaN506/scientific-data-processing-pipeline.git
+cd scientific-data-processing-pipeline
 ```
 
 ### 2. Create a virtual environment
@@ -371,7 +371,7 @@ The following database tables were verified in the Neon `public` schema:
 
 The cloud workflow is an on-demand execution environment, not a continuously running web service. Pipeline files and reports generated inside the temporary container are not automatically retained as downloadable artifacts unless artifact upload is configured.
 
-**[View GitHub Actions execution history →](https://github.com/KavyaN506/SciPipe/actions)**
+**[View GitHub Actions execution history →](https://github.com/KavyaN506/scientific-data-processing-pipeline/actions)**
 
 ## 🐳 Docker Deployment
 
@@ -436,7 +436,7 @@ The project has a verified suite of **70 passing tests**, covering:
 
 GitHub Actions automatically runs tests on pushes to `main` and pull requests targeting `main`.
 
-**[View CI workflow and execution history →](https://github.com/KavyaN506/SciPipe/actions)**
+**[View CI workflow and execution history →](https://github.com/KavyaN506/scientific-data-processing-pipeline/actions)**
 
 ## ⚠️ Current Scope & Limitations
 
@@ -474,6 +474,6 @@ It is being developed with an interest in scientific software, particle physics 
   <br /><br />
   <sub>Developed by Kavya Nair</sub>
   <br /><br />
-  <a href="https://github.com/KavyaN506/SciPipe">GitHub Repository</a> •
-  <a href="https://github.com/KavyaN506/SciPipe/actions">GitHub Actions</a>
+  <a href="https://github.com/KavyaN506/scientific-data-processing-pipeline">GitHub Repository</a> •
+  <a href="https://github.com/KavyaN506/scientific-data-processing-pipeline/actions">GitHub Actions</a>
 </p>

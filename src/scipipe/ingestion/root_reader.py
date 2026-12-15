@@ -3,7 +3,7 @@ from pathlib import Path
 import awkward as ak
 import uproot
 
-from scipipe.ingestion.csv_reader import calculate_file_checksum
+from scipipe.ingestion.file_utils import calculate_file_checksum
 
 
 def read_root_dataset(

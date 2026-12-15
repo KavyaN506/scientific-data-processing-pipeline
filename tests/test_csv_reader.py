@@ -18,6 +18,7 @@ def test_read_csv_dataset():
     assert metadata["row_count"] == 5
     assert metadata["column_count"] == 4
     assert len(metadata["sha256"]) == 64
+    assert metadata["checksum_sha256"] == metadata["sha256"]
 
 
 def test_missing_file():
