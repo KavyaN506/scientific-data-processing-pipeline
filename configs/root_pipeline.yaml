@@ -37,3 +37,9 @@ logging:
 
 reporting:
   validation_report: reports/root_validation_report.json
+  summary_statistics: reports/root_summary_statistics.json
+  execution_metadata: reports/root_run_metadata.json
+  analysis_report: reports/root_analysis_report.json
+  visualization:
+    enabled: true
+    output_directory: reports/root_figures

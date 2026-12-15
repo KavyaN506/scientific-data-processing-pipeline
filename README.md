@@ -11,7 +11,7 @@
   <a href="https://github.com/KavyaN506/SciPipe/actions/workflows/tests.yml">
     <img src="https://github.com/KavyaN506/SciPipe/actions/workflows/tests.yml/badge.svg" alt="CI Status" />
   </a>
-  <img src="https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Python-3.11%2B-blue?logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/ROOT-Data%20Support-6C3483" alt="ROOT Support" />
   <img src="https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/PostgreSQL-Integrated-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL" />

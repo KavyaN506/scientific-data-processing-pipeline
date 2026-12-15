@@ -3,9 +3,9 @@ numpy
 matplotlib
 uproot
 awkward
-pydantic
 sqlalchemy
+alembic
 psycopg[binary]
 pyyaml
-pytest
 python-dotenv
+pytest

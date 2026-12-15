@@ -11,7 +11,7 @@ pipeline:
     - energy_gev
     - eta
     - weight
-  output_path: data/processed
+  output_path: data/processed/root_postgres
 
 validation:
   reject_invalid_records: false
@@ -38,14 +38,20 @@ validation:
     - energy_gev
     - eta
     - weight
+  iqr_multiplier: 1.5
 
-  iqr_multiplier: 1.5 
 logging:
   level: INFO
-  file: logs/root_pipeline.log
+  file: logs/root_postgres_pipeline.log
 
 reporting:
-  validation_report: reports/root_validation_report.json
+  validation_report: reports/root_postgres_validation_report.json
+  summary_statistics: reports/root_postgres_summary_statistics.json
+  execution_metadata: reports/root_postgres_run_metadata.json
+  analysis_report: reports/root_postgres_analysis_report.json
+  visualization:
+    enabled: true
+    output_directory: reports/root_postgres_figures
 
 database:
   enabled: true

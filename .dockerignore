@@ -7,3 +7,9 @@ __pycache__/
 .env
 logs/
 reports/
+
+# Generated datasets and build metadata
+data/processed/
+*.egg-info/
+build/
+dist/
